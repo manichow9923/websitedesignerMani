@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Mani websitedesigner  
+- 👋 Hi, I’m Mani  
 - 👀 I’m interested in web designes
 - 🌱 I’m currently learning node js 
 - 💞️ I’m looking to collaborate on front end developers
